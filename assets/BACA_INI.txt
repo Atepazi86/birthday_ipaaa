@@ -1,0 +1,52 @@
+CARA MENAMBAHKAN FOTO, MUSIK, DAN VIDEO
+=========================================
+
+Taruh file kamu di folder "assets" ini dengan nama PERSIS seperti berikut.
+Semua pengunjung yang membuka halaman akan otomatis melihat/mendengar file ini
+(tidak perlu upload manual lagi).
+
+FOTO (16 slot, urut sesuai polaroid di halaman)
+------------------------------------------------
+foto1.jpg   (atau foto1.jpeg / foto1.png / foto1.webp)
+foto2.jpg
+foto3.jpg
+...
+foto16.jpg
+
+- Kalau slot foto tertentu tidak diisi, polaroid itu tetap kosong dan
+  bisa diklik pengunjung untuk upload sendiri (hanya tampil di layar mereka).
+- Disarankan resolusi foto tidak terlalu besar (misalnya di bawah 1-2 MB per foto)
+  supaya halaman cepat dibuka.
+
+MUSIK LATAR (pilih salah satu nama & format)
+------------------------------------------------
+lagu.mp3   (atau lagu.wav / lagu.ogg / lagu.m4a)
+
+VIDEO KENANGAN (pilih salah satu nama & format)
+------------------------------------------------
+video.mp4   (atau video.webm / video.mov)
+
+- Sebaiknya kompres video dulu (misalnya lewat HandBrake atau situs kompres online)
+  supaya ukurannya tidak terlalu besar untuk di-upload ke GitHub.
+- GitHub punya batas ukuran file (disarankan di bawah ~25-50 MB per file agar aman,
+  repo gratis juga ada batas total ukuran).
+
+SETELAH FILE DITARUH DI SINI
+------------------------------------------------
+1. Pastikan struktur foldernya seperti ini saat di-upload ke GitHub:
+
+   nama-repo/
+     index.html
+     assets/
+       foto1.jpg
+       foto2.jpg
+       ...
+       lagu.mp3
+       video.mp4
+
+2. Upload semuanya (index.html + folder assets beserta isinya) ke repo GitHub kamu.
+3. Aktifkan GitHub Pages (Settings > Pages > pilih branch "main" folder "/root").
+4. Buka link GitHub Pages-nya — foto, musik, dan video akan otomatis muncul
+   untuk SEMUA orang yang membuka link tersebut.
+
+Catatan: file BACA_INI.txt ini boleh dihapus, tidak memengaruhi tampilan halaman.
